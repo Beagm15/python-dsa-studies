@@ -9,8 +9,8 @@ This repository documents my study progress in **Python**, **Data Structures & A
 ```text
 python-dsa-studies/
 ├── cs50p/                  # Harvard's CS50P (Introduction to Programming with Python)
-│   ├── week-0-functions-variables/
-│   ├── week-1-conditionals/
+│ x ├── week-0-functions-variables/
+│ x ├── week-1-conditionals/
 │   ├── week-2-loops/
 │   ├── week-3-exceptions/
 │   ├── week-4-libraries/
