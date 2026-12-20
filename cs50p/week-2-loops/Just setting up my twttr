@@ -1,0 +1,12 @@
+post = input("Input: ")
+
+def slang(post:str) -> str:
+    vazio = ""
+
+    for i in range (len(post)):
+        if post[i].lower() not in ["a", "e", "i", "o", "u"]:
+            vazio += post[i]
+
+    return vazio
+
+print(f"Output: {slang(post)}")
