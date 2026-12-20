@@ -1,0 +1,14 @@
+def coke_machine():
+    z = 50
+
+    while z > 0:
+        print(f"Amount Due: {z}")
+        moeda = int(input("Insert Coin: "))
+
+        if moeda in [5, 10 ,25]:
+            z = z - moeda
+
+    troco = abs(z)
+    print(f"Change Owed: {troco}")
+
+coke_machine()
