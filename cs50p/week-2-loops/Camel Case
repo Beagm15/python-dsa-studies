@@ -1,0 +1,17 @@
+name = input("camelCase: ")
+
+def camel_case(name:str) -> str:
+    snake = ""
+
+    for i in range (len(name)):
+        if name[i].islower():
+            snake = snake + name[i]
+
+        elif name[i].isupper():
+            if i != 0:
+                snake = snake + "_"
+            snake = snake + name[i].lower()
+
+    return snake
+
+print(camel_case(name))
