@@ -1,0 +1,10 @@
+def main():
+    m = input("m:)
+    convert(m)
+    print(convert(m))
+def convert(m):
+    #E=mc*2
+    c = int(300000000)
+    return m * c * c
+
+main()
