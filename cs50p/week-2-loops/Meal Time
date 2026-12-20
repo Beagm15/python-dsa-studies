@@ -1,0 +1,28 @@
+def main():
+
+    time = input("What time is it? ")
+
+    time_ = convert(time)
+
+    if time_ >= 7 and time_<= 8:
+        print("breakfast time")
+
+    if time_ >= 12 and time_<= 13:
+        print("lunch time")
+
+    if time_ >= 18 and time_<= 19:
+        print("dinner time")
+
+
+def convert(time):
+
+    hours, minutes = time.split(":")
+
+    hours_ = float(hours)
+    minutes_ = float(minutes) / 60
+
+    return hours_ + minutes_
+
+
+if __name__ == "__main__":
+    main()
